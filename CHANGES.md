@@ -1,3 +1,11 @@
+### Skin Composer *Spineless* Version 65 ###
+* Changed the existing palettes in PopColorPicker so they don't say Oklab when they're actually RGB.
+* Added a large 256-color palette, Yam4, because it has descriptive names for colors and provides a lot to choose.
+* Fix paths on Windows, which the file picker needs to be separated by backslashes there.
+* Use Proguard to minimize the release JARs and binaries.
+* Update Construo to 2.4.2 .
+* Update Gradle to 9.9.4 .
+
 ### Skin Composer *Spineless* Version 64 ###
 * Fixed a bug in save dialogs where it would often default to the user home directory.
 * Fixed a freezing bug in the Export dialog's browse for files button.

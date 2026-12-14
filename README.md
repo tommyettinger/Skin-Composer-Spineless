@@ -3,10 +3,12 @@
 ### ![Logo](docs/images/logo.png) ###
 
 * Use Skin Composer to create skins for libGDX's Scene2D.UI!
-* Version 64
+* Version 65
+* Fork of [raeleus/skin-composer](https://github.com/raeleus/skin-composer) with the non-FLOSS Spine dependency removed
 * Live preview of all widgets with configurable options
 * Specify tinted, tiled, and custom created Drawables right in the editor
 * Includes BitmapFont editor and Image font generator like Shoebox
+  * Image font system from skin-composer has been fixed up a little
 * Freetype support and custom serializer to generate fonts from Json
 * Nine-Patch editor with batch functions for multiple images
 * Integrated support for [TenPatch](https://github.com/raeleus/TenPatch) allowing for smart-resizing, animated UI's
@@ -15,7 +17,7 @@
 * Create basic Scene2D layouts with Scene Composer
 * Implements a rich text editor for [TextraTypist](https://github.com/tommyettinger/textratypist) TypingLabel
 * VisUI template and sample projects included
-* Fork of [raeleus/skin-composer](https://github.com/raeleus/skin-composer) with the non-FLOSS Spine dependency removed
+* Color swatches from skin-composer and PopColorPicker have been revised
 
 # [DOWNLOAD HERE](https://github.com/tommyettinger/Skin-Composer-Spineless/releases) #
 
@@ -49,7 +51,8 @@ Video tutorials are available on [YouTube](https://www.youtube.com/playlist?list
 
 ### Contributors and Forking ###
 
-If you have trouble compiling or running the app from source, try using JDK 21.
+If you have trouble compiling or running the app from source, try using JDK 25. JBRSDK 25 (JetBrains SDK) is
+recommended if you don't have JDK 25 already.
 
 ### License ###
 MIT License
