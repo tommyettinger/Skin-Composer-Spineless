@@ -122,7 +122,18 @@ public class FreeTypeFontData implements Json.Serializable {
                 generator.dispose();
             }
         } else {
-            if (file == null || !file.exists()) return;
+            if (file == null) return;
+            if(!file.exists()){
+                FileHandle saveFile = new FileHandle(projectData.getLastOpenSavePath());
+                FileHandle target;
+                if(!saveFile.exists()){
+                    target = Main.appFolder.child("temp/");
+                } else {
+                    target = saveFile;
+                }
+                file = target.child(file.path());
+                if(!file.exists()) return;
+            }
             FreeTypeFontGenerator generator = new FreeTypeFontGenerator(file);
             generator.setMaxTextureSize(FreeTypeFontGenerator.NO_MAXIMUM);
             FreeTypeFontParameter parameter = new FreeTypeFontParameter();
