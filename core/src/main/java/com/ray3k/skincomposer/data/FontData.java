@@ -109,6 +109,7 @@ public class FontData implements Json.Serializable {
     public static class NameFormatException extends Exception {
 
         public NameFormatException() {
+            super("Font names must be non-null and not include whitespace, start with a digit, or include non-alphanumeric characters");
         }
         
     }

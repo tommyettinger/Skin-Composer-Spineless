@@ -1,3 +1,6 @@
+### Skin Composer *Spineless* Version 66 (in development) ###
+* FreeType fonts now can be loaded from relative paths, at least if the .scmp file has been saved already. (Everything else could use relative paths already.)
+
 ### Skin Composer *Spineless* Version 65 ###
 * Changed the existing palettes in PopColorPicker so they don't say Oklab when they're actually RGB.
 * Added a large 256-color palette, Yam4, because it has descriptive names for colors and provides a lot to choose.
